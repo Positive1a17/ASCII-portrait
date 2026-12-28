@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000"><meta name="robots" content="noindex,nofollow">
+<title>1A17 · CODE Portrait</title>
+<style>
+:root{color-scheme:dark;--muted:#a19f99;--line:#ffffff26;--ink:#f6f2eb}*{box-sizing:border-box}html,body{height:100%;margin:0;background:#000;color:var(--ink)}body{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;overflow:hidden}
+main{width:100%;height:100%;height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:max(12px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));gap:7px}
+header,footer{max-width:970px;width:100%;margin:auto}header{display:flex;align-items:center;justify-content:space-between;gap:14px;font-size:12px;letter-spacing:.1em;color:var(--muted);height:44px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.mark{font-size:14px;letter-spacing:.11em;color:var(--ink);font-weight:600}.stage{position:relative;display:grid;place-items:center;min-height:0;min-width:0;overflow:hidden}canvas{display:block;max-width:100%;max-height:100%;width:auto;height:auto;aspect-ratio:9/16;background:#000;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}.loading{position:absolute;color:var(--muted);letter-spacing:.13em;font-size:12px;pointer-events:none}.loading[hidden]{display:none}
+footer{padding-top:8px;border-top:1px solid var(--line);display:grid;gap:7px}.controls{display:flex;gap:8px;align-items:center;justify-content:space-between}.zoomrow{display:flex;gap:8px;align-items:center;justify-content:center}button,select{color:var(--ink);font:inherit;font-size:13px;border:1px solid var(--line);border-radius:4px;background:#090909;padding:9px 11px;min-height:40px;cursor:pointer;white-space:nowrap}button:hover,button:focus-visible,select:focus-visible{background:#191919;outline:1px solid #bbb}.progress{min-width:0;flex:1;display:grid;gap:6px}.track{height:2px;background:#222;overflow:hidden}.track span{display:block;height:100%;width:0;background:#b9b8b2}.time,.hint,#zoomlevel{font-size:11px;letter-spacing:.04em;color:var(--muted)}#zoomlevel{min-width:46px;text-align:center}.hint{flex:1;text-align:right}.zoomrow button{min-width:44px;font-size:18px;padding:4px 10px}.zoomrow #fit{font-size:12px;min-width:auto}.density{white-space:nowrap}
+@media(max-width:480px){main{gap:4px;padding-left:9px;padding-right:9px}header{font-size:10px;gap:6px}footer{gap:6px}button,select{font-size:12px;padding:8px;min-height:40px}.mark{font-size:12px}.density{font-size:10px}.hint{font-size:9px;line-height:1.2}}
+</style></head>
+<body><main><header><span class="mark">1A17 / CODE</span><span class="density">360 × 480</span><span class="density">NIGHT PORTRAIT</span></header>
+<section class="stage" aria-label="Анимированный портрет из символов"><canvas id="art" aria-label="Живой портрет из цифр и кода"></canvas><div class="loading" id="loading">СОБИРАЕМ ПОРТРЕТ…</div></section>
+<footer><div class="controls"><button id="restart" aria-label="Повторить анимацию">↻ Повтор</button><div class="progress"><div class="track"><span id="bar"></span></div><div class="time" id="clock">00:00 / 00:23</div></div><button id="toggle">Пауза</button></div><div class="zoomrow"><button id="minus" aria-label="Уменьшить">−</button><span id="zoomlevel">1.0×</span><button id="plus" aria-label="Увеличить">+</button><button id="fit">Общий план</button><span class="hint">Щипок / колесо · перемещение пальцем</span></div></footer></main>
+<script src="portrait.js?v=2"></script><script src="animation.js?v=2"></script></body></html>
